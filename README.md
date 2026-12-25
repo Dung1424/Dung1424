@@ -4,16 +4,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/Dung1424/AI-Engineer">
-  <img src="https://img.shields.io/badge/AI--Engineer_Portfolio-12_Applied_Systems-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=090D16&color=1E293B" alt="AI-Engineer Portfolio"/>
-</a>
-<a href="mailto:dangtiendung257@gmail.com">
-  <img src="https://img.shields.io/badge/Email-dangtiendung257%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=090D16&color=1E293B" alt="Email Dang Tien Dung"/>
-</a>
-<a href="https://github.com/Dung1424?tab=followers">
-  <img src="https://img.shields.io/github/followers/Dung1424?label=Followers&style=for-the-badge&logo=github&logoColor=818CF8&labelColor=090D16&color=1E293B" alt="GitHub Followers"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=Dung1424&label=Views&style=for-the-badge&color=1E293B&labelColor=090D16" alt="Profile Views"/>
+<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://img.shields.io/badge/AI--Engineer-12_Systems-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=090D16&color=1E293B" alt="AI-Engineer Portfolio"/></a>&nbsp;&nbsp;<a href="mailto:dangtiendung257@gmail.com"><img src="https://img.shields.io/badge/Email-dangtiendung257%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=090D16&color=1E293B" alt="Email Dang Tien Dung"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424?tab=followers"><img src="https://img.shields.io/github/followers/Dung1424?label=Followers&style=for-the-badge&logo=github&logoColor=818CF8&labelColor=090D16&color=1E293B" alt="GitHub Followers"/></a>
 
 <br/>
 
@@ -102,7 +93,7 @@ Flagship end-to-end systems built inside **[`Dung1424/AI-Engineer`](https://gith
 <td width="50%" valign="top">
 
 ### 🎥 [Mây Vision — Real-Time Video Analytics](https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics)
-`Computer Vision` · `YOLO11n` · `ByteTrack` · `FastAPI` · `Vue 3`
+`Computer Vision` · `YOLO11n` · `ByteTrack` · `FastAPI` · `Vue.js`
 
 Multi-object detection and tracking system for zone monitoring and people/object counting.
 - Draw custom **ROI Polygons** & bidirectional **In/Out counting lines** directly on HTML5 Canvas
@@ -113,7 +104,7 @@ Multi-object detection and tracking system for zone monitoring and people/object
 <td width="50%" valign="top">
 
 ### 🎙️ [Mây Voice — 2-Way Real-Time Voice Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/11-voice-agent)
-`Voice AI` · `LiveKit WebRTC` · `Silero VAD` · `Whisper v3` · `Llama 3.3`
+`Voice AI` · `LiveKit WebRTC` · `Silero VAD` · `Whisper v3` · `Llama-3.3`
 
 Full-duplex conversational AI call center engineered for low latency and instant interruption handling.
 - Real-time bidirectional audio over **LiveKit WebRTC** with server-side **Silero VAD** barge-in
@@ -250,15 +241,7 @@ Open to collaborating on **Applied AI Systems**, **Voice &amp; Vision Pipelines*
 
 <br/>
 
-<a href="mailto:dangtiendung257@gmail.com">
-  <img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=090D16&color=1E293B" alt="Email Dang Tien Dung"/>
-</a>
-<a href="https://github.com/Dung1424">
-  <img src="https://img.shields.io/badge/GitHub-%40Dung1424-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=090D16&color=1E293B" alt="Dung1424 on GitHub"/>
-</a>
-<a href="https://github.com/Dung1424/AI-Engineer">
-  <img src="https://img.shields.io/badge/Explore-AI--Engineer_Repo-0F172A?style=for-the-badge&logo=python&logoColor=34D399&labelColor=090D16&color=1E293B" alt="Explore AI-Engineer Repository"/>
-</a>
+<a href="mailto:dangtiendung257@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=090D16&color=1E293B" alt="Email Dang Tien Dung"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424"><img src="https://img.shields.io/badge/GitHub-%40Dung1424-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=090D16&color=1E293B" alt="Dung1424 on GitHub"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://img.shields.io/badge/Explore-AI--Engineer_Repo-0F172A?style=for-the-badge&logo=python&logoColor=34D399&labelColor=090D16&color=1E293B" alt="Explore AI-Engineer Repository"/></a>
 
 <br/><br/>
 

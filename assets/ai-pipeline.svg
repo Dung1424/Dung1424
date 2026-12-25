@@ -8,7 +8,7 @@
       <stop offset="100%" stop-color="#0E1525"/>
     </linearGradient>
 
-    <linearGradient id="pipeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="pipeLine" gradientUnits="userSpaceOnUse" x1="170" y1="146" x2="1030" y2="146">
       <stop offset="0%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#818CF8"/>
       <stop offset="100%" stop-color="#34D399"/>
