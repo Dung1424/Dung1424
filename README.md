@@ -1,19 +1,28 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Dang Tien Dung — AI Engineer & Full-Stack Systems Builder"/>
+<img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-hero.svg" width="100%" alt="Dang Tien Dung — AI Engineer & Full-Stack Systems Builder"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://img.shields.io/badge/AI--Engineer-12_Systems-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=090D16&color=1E293B" alt="AI-Engineer Portfolio"/></a>&nbsp;&nbsp;<a href="mailto:dangtiendung257@gmail.com"><img src="https://img.shields.io/badge/Email-dangtiendung257%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=090D16&color=1E293B" alt="Email Dang Tien Dung"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424?tab=followers"><img src="https://img.shields.io/github/followers/Dung1424?label=Followers&style=for-the-badge&logo=github&logoColor=818CF8&labelColor=090D16&color=1E293B" alt="GitHub Followers"/></a>
+<!-- Pixel bunny animation: DIMFLIX/DIMFLIX (MIT). See THIRD_PARTY_NOTICES.md. -->
+<img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/pixel-bunny.gif" width="175" alt="Pixel bunny mascot"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&random=false&width=880&height=42&lines=AI+Engineer+%26+Full-Stack+Systems+Builder;Real-Time+Vision+%E2%80%A2+YOLO11n+%2B+ByteTrack+%2B+ROI+Guard;2-Way+Voice+AI+%E2%80%A2+LiveKit+WebRTC+%2B+Whisper+v3+%2B+Llama+3.3;Grounded+Agents+%26+RAG+%E2%80%A2+HITL+Checkpoints+%2B+OpenCLIP" alt="Animated AI Engineer tagline"/>
+
+<br/>
+
+<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://img.shields.io/badge/AI--Engineer-12_Systems-0284C7?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=0B1120" alt="AI-Engineer Portfolio"/></a>&nbsp;&nbsp;<a href="mailto:dangtiendung257@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Connect-10B981?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0B1120" alt="Email Dang Tien Dung"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424?tab=followers"><img src="https://img.shields.io/github/followers/Dung1424?label=Followers&style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0B1120&color=7C3AED" alt="GitHub Followers"/></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Viet_Nam-%F0%9F%87%BB%F0%9F%87%B3-06B6D4?style=for-the-badge&labelColor=0B1120" alt="Viet Nam"/>
 
 <br/>
 
 <sub>
   <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#featured-ai-systems">AI Systems</a> &nbsp;·&nbsp;
+  <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#github-telemetry">GitHub Stats</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
 </sub>
 
@@ -23,131 +32,43 @@
 
 <a id="about"></a>
 
-## About
-
-<table>
-<tr>
-<td width="68%" valign="top">
-
-### Hi, I'm Dang Tien Dung
-
-I'm an **AI Engineer & Full-Stack Systems Builder** based in **Viet Nam 🇻🇳**, focused on turning machine learning models and LLMs into reliable, grounded, end-to-end software products.
-
-My engineering background spans full-stack web platforms (**Python / FastAPI, Vue.js, Laravel, Node.js, Go**), which lets me own the entire lifecycle of an AI product — from data ingestion, model inference, and evaluation baselines to low-latency APIs and interactive UIs.
-
-**Current focus**
-- **Real-Time Computer Vision** — multi-object detection & tracking (`YOLO11n + ByteTrack`), ROI geometry, and false-alarm filtering
-- **Low-Latency Voice AI** — full-duplex `LiveKit WebRTC` voice agents with server-side `Silero VAD`, `Whisper v3 Turbo`, and streaming TTS
-- **Grounded Agents & RAG** — tool-calling workflows with human-in-the-loop checkpoints, verifiable citations, and hallucination guardrails
-- **Multimodal & Classical ML** — local `OpenCLIP / MiniLM` semantic search, `PyTorch` vision classifiers, and time-split anomaly detection
-
-> *"Reliable AI isn't just a prompt — it's clear architecture, verifiable sources, measurable baselines, and a clean user interface."*
-
-</td>
-<td width="32%" align="center" valign="middle">
-
-<!-- Pixel bunny animation: DIMFLIX/DIMFLIX (MIT). See THIRD_PARTY_NOTICES.md. -->
-<img src="./assets/pixel-bunny.gif" width="185" alt="Pixel bunny mascot"/>
-
-<br/>
-
-<code>AI Engineer · Full-Stack</code><br/>
-<sub>Viet Nam 🇻🇳 · Building in public</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-
-<br/>
-
-<a id="architecture"></a>
-
-## AI Engineering Approach
-
-<div align="center">
-  <img src="./assets/ai-pipeline.svg" width="100%" alt="End-to-End AI Engineering Architecture"/>
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-about.svg" width="100%" alt="About Dang Tien Dung — AI Engineering Profile"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-divider.svg" width="100%" alt=""/>
 </div>
-
-<br/>
 
 <a id="featured-ai-systems"></a>
 
 ## Featured AI Systems
 
-Flagship end-to-end systems built inside **[`Dung1424/AI-Engineer`](https://github.com/Dung1424/AI-Engineer)** — each engineered with isolated environments, dedicated APIs, interactive frontends, and reproducible local workflows.
+<p align="left">
+  End-to-end applied AI systems engineered inside <a href="https://github.com/Dung1424/AI-Engineer"><b><code>Dung1424/AI-Engineer</code></b></a> — click any card to inspect the architecture, API, and local runnable demo.
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🎥 [Mây Vision — Real-Time Video Analytics](https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics)
-`Computer Vision` · `YOLO11n` · `ByteTrack` · `FastAPI` · `Vue.js`
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-may-vision.svg" width="49%" alt="Mây Vision — Real-Time Video Analytics"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/11-voice-agent"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-may-voice.svg" width="49%" alt="Mây Voice — 2-Way Real-Time AI Voice Agent"/></a>
 
-Multi-object detection and tracking system for zone monitoring and people/object counting.
-- Draw custom **ROI Polygons** & bidirectional **In/Out counting lines** directly on HTML5 Canvas
-- False-alarm suppression via **Dwell Time** & **Cooldown** logic
-- Automated JPEG evidence snapshots, H.264 event-overlay video export, and **Cloudflare AI** summaries
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/10-task-agent"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-task-agent.svg" width="49%" alt="Order Support Action Agent"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-rag-suite.svg" width="49%" alt="RAG, Multimodal & Vision Suite"/></a>
 
-</td>
-<td width="50%" valign="top">
+</div>
 
-### 🎙️ [Mây Voice — 2-Way Real-Time Voice Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/11-voice-agent)
-`Voice AI` · `LiveKit WebRTC` · `Silero VAD` · `Whisper v3` · `Llama-3.3`
-
-Full-duplex conversational AI call center engineered for low latency and instant interruption handling.
-- Real-time bidirectional audio over **LiveKit WebRTC** with server-side **Silero VAD** barge-in
-- **Whisper v3 Turbo** ASR + **Llama 3.3 70B** zero-regex NLU
-- Spoken confirmation flows, anti-hallucination guardrails, and streaming **Neural TTS**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [Order Support & Action Task Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/10-task-agent)
-`Agentic AI` · `Tool Use` · `HITL` · `SQLite` · `Cloudflare AI`
-
-Tool-executing support and refund agent designed for high-stakes operational workflows.
-- Orchestrates **8 structured AI tools** over a stateful SQLite order store
-- Parallel **human-in-the-loop (HITL)** review & edit pause points before state mutations
-- Resumable checkpoints, source-grounded reasoning, and atomic transaction receipts
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 [Grounded RAG, Multimodal Search & Vision Suite](https://github.com/Dung1424/AI-Engineer)
-`PyTorch` · `OpenCLIP` · `MiniLM` · `RAG` · `Scikit-learn` · `Go`
-
-A modular suite of applied ML & retrieval applications with verifiable evidence and baseline evaluations.
-- **[Multimodal Search](https://github.com/Dung1424/AI-Engineer/tree/main/projects/05-semantic-search)**: local `MiniLM` / `OpenCLIP` versioned cosine indexing for text & images
-- **[Image Moderation](https://github.com/Dung1424/AI-Engineer/tree/main/projects/04-image-classification-moderation)**: `PyTorch / MobileNetV3` quality checks & decision snapshots
-- **[Document RAG](https://github.com/Dung1424/AI-Engineer/tree/main/projects/02-document-rag)** & **[Anomaly Detection](https://github.com/Dung1424/AI-Engineer/tree/main/projects/09-prediction-anomaly)**: citation-backed QA & time-split `Isolation Forest`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>View all 12 Applied AI Systems &amp; Interactive Learning Workspace</b></summary>
 <br/>
 
-| # | System | Core Stack &amp; Capabilities |
+<details>
+<summary><b>Explore all 12 Applied AI Systems &amp; Interactive Learning Workspace</b></summary>
+<br/>
+
+| # | System | Core Stack &amp; Highlights |
 |:-:|:--|:--|
-| 12 | [Mây Vision — Video Analytics](https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics) | YOLO11n + ByteTrack, ROI polygon, In/Out line counting, H.264 overlay, FastAPI &amp; Vue |
+| 12 | [Mây Vision — Video Analytics](https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics) | YOLO11n + ByteTrack, ROI polygon, In/Out line counting, H.264 overlay, FastAPI &amp; Vue.js |
 | 11 | [Mây Voice — 2-Way Voice Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/11-voice-agent) | LiveKit WebRTC, Silero VAD, Whisper v3 Turbo, Llama 3.3 70B, streaming Neural TTS |
-| 10 | [Order Support &amp; Action Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/10-task-agent) | 8 AI tools, SQLite, HITL approval checkpoints, atomic receipts |
+| 10 | [Order Support &amp; Action Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/10-task-agent) | 8 Cloudflare AI tools, SQLite, HITL approval checkpoints, atomic receipts |
 | 09 | [Prediction &amp; Anomaly Detection](https://github.com/Dung1424/AI-Engineer/tree/main/projects/09-prediction-anomaly) | Random Forest, Isolation Forest, temporal splits, drift evaluation |
 | 08 | [Grounded CSV Analytics &amp; Reporting](https://github.com/Dung1424/AI-Engineer/tree/main/projects/08-csv-reporting) | Go exact-rational validation, row-linked snapshots, fact-based reporting |
 | 07 | [Call Transcription &amp; Audit](https://github.com/Dung1424/AI-Engineer/tree/main/projects/07-call-processing) | FFmpeg, local Whisper, versioned transcripts, audio-synced citations |
@@ -157,21 +78,33 @@ A modular suite of applied ML & retrieval applications with verifiable evidence 
 | 03 | [Invoice &amp; Contract Extraction](https://github.com/Dung1424/AI-Engineer/tree/main/projects/03-document-extraction) | Labeled field extraction, total/date validation, structured JSON export |
 | 02 | [Citation-Backed Document RAG](https://github.com/Dung1424/AI-Engineer/tree/main/projects/02-document-rag) | TXT/MD/PDF ingestion, local retrieval baselines, verifiable source citations |
 | 01 | [Customer Support Chatbot](https://github.com/Dung1424/AI-Engineer/tree/main/projects/01-customer-support-chatbot) | Policy &amp; order tool routing, grounded answers, support ticket workflows |
-| — | [AI Path — Interactive Learning App](https://github.com/Dung1424/AI-Engineer/tree/main/learning-app) | Vue workspace for 6-stage AI Engineer curriculum (Python, Math, ML, DL, LLM/RAG, Workflows) |
+| — | [AI Path — Interactive Learning App](https://github.com/Dung1424/AI-Engineer/tree/main/learning-app) | Vue.js workspace for 6-stage AI Engineer curriculum (Python, Math, ML, DL, LLM/RAG, Workflows) |
 
 </details>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-divider.svg" width="100%" alt=""/>
+</div>
+
+<a id="architecture"></a>
+
+## AI Engineering Architecture
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-pipeline.svg" width="100%" alt="End-to-End AI Engineering Architecture"/>
 </div>
 
 <br/>
 
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-divider.svg" width="100%" alt=""/>
+</div>
+
 <a id="tech-stack"></a>
 
-## Technical Stack
+## Tech Stack
 
 <div align="center">
 
@@ -180,14 +113,7 @@ A modular suite of applied ML & retrieval applications with verifiable evidence 
 
 <br/>
 
-![YOLO11](https://img.shields.io/badge/YOLO11_+_ByteTrack-0F172A?style=flat-square&logoColor=38BDF8&color=1E293B)
-![LiveKit](https://img.shields.io/badge/LiveKit_WebRTC-0F172A?style=flat-square&color=1E293B)
-![Whisper](https://img.shields.io/badge/Whisper_v3_Turbo-0F172A?style=flat-square&color=1E293B)
-![Silero VAD](https://img.shields.io/badge/Silero_VAD-0F172A?style=flat-square&color=1E293B)
-![Llama 3.3](https://img.shields.io/badge/Llama_3.3_/_LLMs-0F172A?style=flat-square&color=1E293B)
-![RAG](https://img.shields.io/badge/RAG_%26_Embeddings-0F172A?style=flat-square&color=1E293B)
-![OpenCLIP](https://img.shields.io/badge/OpenCLIP_/_MiniLM-0F172A?style=flat-square&color=1E293B)
-![Agentic AI](https://img.shields.io/badge/Tool_Agents_%26_HITL-0F172A?style=flat-square&color=1E293B)
+<img src="https://img.shields.io/badge/YOLO11_+_ByteTrack-0284C7?style=flat-square&labelColor=0B1120" alt="YOLO11 + ByteTrack"/>&nbsp;<img src="https://img.shields.io/badge/LiveKit_WebRTC-7C3AED?style=flat-square&labelColor=0B1120" alt="LiveKit WebRTC"/>&nbsp;<img src="https://img.shields.io/badge/Whisper_v3_Turbo-6366F1?style=flat-square&labelColor=0B1120" alt="Whisper v3 Turbo"/>&nbsp;<img src="https://img.shields.io/badge/Silero_VAD-0EA5E9?style=flat-square&labelColor=0B1120" alt="Silero VAD"/>&nbsp;<img src="https://img.shields.io/badge/Llama_3.3_/_LLMs-8B5CF6?style=flat-square&labelColor=0B1120" alt="Llama 3.3 / LLMs"/>&nbsp;<img src="https://img.shields.io/badge/RAG_%26_Embeddings-10B981?style=flat-square&labelColor=0B1120" alt="RAG & Embeddings"/>&nbsp;<img src="https://img.shields.io/badge/OpenCLIP_/_MiniLM-D97706?style=flat-square&labelColor=0B1120" alt="OpenCLIP / MiniLM"/>&nbsp;<img src="https://img.shields.io/badge/Tool_Agents_%26_HITL-14B8A6?style=flat-square&labelColor=0B1120" alt="Tool Agents & HITL"/>
 
 <br/><br/>
 
@@ -204,21 +130,31 @@ A modular suite of applied ML & retrieval applications with verifiable evidence 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-divider.svg" width="100%" alt=""/>
 </div>
 
-<br/>
+<a id="github-telemetry"></a>
 
-<a id="activity"></a>
-
-## Contribution Activity
+## GitHub Telemetry &amp; Activity
 
 <div align="center">
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dung1424&theme=tokyonight" width="100%" alt="GitHub profile details"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dung1424&theme=tokyonight" width="49%" alt="GitHub statistics"/>&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dung1424&theme=tokyonight" width="49%" alt="Repositories per language"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=Dung1424&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=A855F7&currStreakLabel=34D399&sideLabels=CBD5E1&dates=64748B" width="72%" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dung1424/Dung1424/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dung1424/Dung1424/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/Dung1424/Dung1424/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution activity snake"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@output/github-contribution-grid-snake.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution activity snake"/>
 </picture>
 
 </div>
@@ -226,10 +162,8 @@ A modular suite of applied ML & retrieval applications with verifiable evidence 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/studio-divider.svg" width="100%" alt=""/>
 </div>
-
-<br/>
 
 <a id="connect"></a>
 
@@ -237,11 +171,11 @@ A modular suite of applied ML & retrieval applications with verifiable evidence 
 
 ### Let's Build Something Meaningful
 
-Open to collaborating on **Applied AI Systems**, **Voice &amp; Vision Pipelines**, **Agentic Workflows**, and **Full-Stack Engineering**.
+Open to collaborating on **Applied AI Systems**, **Real-Time Vision &amp; Voice Pipelines**, **Agentic Workflows**, and **Full-Stack Engineering**.
 
 <br/>
 
-<a href="mailto:dangtiendung257@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=090D16&color=1E293B" alt="Email Dang Tien Dung"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424"><img src="https://img.shields.io/badge/GitHub-%40Dung1424-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=090D16&color=1E293B" alt="Dung1424 on GitHub"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://img.shields.io/badge/Explore-AI--Engineer_Repo-0F172A?style=for-the-badge&logo=python&logoColor=34D399&labelColor=090D16&color=1E293B" alt="Explore AI-Engineer Repository"/></a>
+<a href="mailto:dangtiendung257@gmail.com"><img src="https://img.shields.io/badge/Email-dangtiendung257%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0B1120" alt="Email Dang Tien Dung"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424"><img src="https://img.shields.io/badge/GitHub-%40Dung1424-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0B1120" alt="Dung1424 on GitHub"/></a>&nbsp;&nbsp;<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://img.shields.io/badge/Explore-AI--Engineer_Repo-0284C7?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=0B1120" alt="Explore AI-Engineer Repository"/></a>
 
 <br/><br/>
 

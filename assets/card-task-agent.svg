@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="248" viewBox="0 0 590 248" role="img" aria-labelledby="title desc">
+  <title id="title">Order Support &amp; Action Task Agent</title>
+  <desc id="desc">Project card for Order Support &amp; Action Task Agent with 8 Cloudflare AI tools, HITL approval checkpoints, and atomic receipts.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071516"/>
+      <stop offset="55%" stop-color="#0B2021"/>
+      <stop offset="100%" stop-color="#0C2A27"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#071516" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="588" height="246" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="590" height="248" fill="url(#bg)"/>
+    <rect width="590" height="248" fill="url(#orb)"/>
+    <rect x="0" y="0" width="590" height="3.5" fill="url(#accent)"/>
+
+    <!-- Top-right Mini Agentic Workflow Graph -->
+    <g transform="translate(422, 22)">
+      <rect width="144" height="84" rx="10" fill="#061112" stroke="#185C4F" stroke-width="1"/>
+      <text x="12" y="17" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="600">AGENT · HITL</text>
+      <circle cx="132" cy="14" r="3" fill="#34D399"/>
+
+      <!-- Workflow edges -->
+      <line x1="34" y1="50" x2="72" y2="50" stroke="#34D399" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="72" y1="50" x2="112" y2="50" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <circle cy="50" r="3" fill="#34D399">
+        <animate attributeName="cx" values="34;72;112" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Nodes -->
+      <rect x="16" y="38" width="24" height="24" rx="6" fill="#0E342D" stroke="#34D399"/>
+      <text x="28" y="53" text-anchor="middle" fill="#A7F3D0" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700">8T</text>
+
+      <rect x="60" y="38" width="24" height="24" rx="6" fill="#0E342D" stroke="#FBBF24"/>
+      <text x="72" y="53" text-anchor="middle" fill="#FDE68A" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="700">OK</text>
+
+      <rect x="104" y="38" width="24" height="24" rx="6" fill="#0E342D" stroke="#2DD4BF"/>
+      <text x="116" y="53" text-anchor="middle" fill="#99F6E4" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700">DB</text>
+    </g>
+
+    <!-- Header Tag -->
+    <g transform="translate(26, 24)">
+      <rect width="136" height="22" rx="11" fill="#0C312B" stroke="#34D399" stroke-opacity="0.55"/>
+      <circle cx="13" cy="11" r="3" fill="#34D399"/>
+      <text x="24" y="14.5" fill="#A7F3D0" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" letter-spacing="1">REPO 10 · AGENT</text>
+
+      <!-- Title -->
+      <text x="0" y="54" fill="#F8FAFC" font-family="Inter, -apple-system, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.4">Order Action Agent</text>
+      <text x="0" y="75" fill="#6EE7B7" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="600">Tool-Executing Support &amp; Refund Workflow</text>
+
+      <!-- Bullet Highlights -->
+      <text x="0" y="106" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">• 8 structured Cloudflare AI tools backed by SQLite store</text>
+      <text x="0" y="126" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">• Parallel human-in-the-loop (HITL) approval pause gates</text>
+      <text x="0" y="146" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12.5">• Resumable checkpoints, grounded refs &amp; atomic receipts</text>
+
+      <!-- Tech Pills -->
+      <g transform="translate(0, 170)" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="84" height="24" rx="6" fill="#0E342D" stroke="#185C4F"/>
+        <text x="42" y="15.5" text-anchor="middle" fill="#A7F3D0">Tool Agent</text>
+
+        <rect x="92" y="0" width="54" height="24" rx="6" fill="#0E342D" stroke="#185C4F"/>
+        <text x="119" y="15.5" text-anchor="middle" fill="#A7F3D0">HITL</text>
+
+        <rect x="154" y="0" width="66" height="24" rx="6" fill="#0E342D" stroke="#185C4F"/>
+        <text x="187" y="15.5" text-anchor="middle" fill="#A7F3D0">SQLite</text>
+
+        <rect x="228" y="0" width="102" height="24" rx="6" fill="#0E342D" stroke="#185C4F"/>
+        <text x="279" y="15.5" text-anchor="middle" fill="#A7F3D0">Cloudflare AI</text>
+
+        <text x="538" y="16" text-anchor="end" fill="#34D399" font-size="11.5">Explore →</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="246.5" rx="16" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
