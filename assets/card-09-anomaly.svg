@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="248" viewBox="0 0 590 248" role="img" aria-labelledby="title desc">
+  <title id="title">Prediction &amp; Anomaly Detection</title>
+  <desc id="desc">Project card for Repo 09 Prediction and Anomaly Detection using Random Forest, Isolation Forest, and temporal splits.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17100A"/>
+      <stop offset="55%" stop-color="#21160D"/>
+      <stop offset="100%" stop-color="#2B1B0F"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#17100A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="588" height="246" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="590" height="248" fill="url(#bg)"/>
+    <rect width="590" height="248" fill="url(#orb)"/>
+    <rect x="0" y="0" width="590" height="3.5" fill="url(#accent)"/>
+
+    <!-- Top-right Mini Anomaly Time-Series Graph -->
+    <g transform="translate(422, 22)">
+      <rect width="144" height="84" rx="10" fill="#100B06" stroke="#6B4A1A" stroke-width="1"/>
+      <text x="12" y="17" fill="#FDE68A" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="600">DRIFT · ALERT</text>
+      <circle cx="132" cy="14" r="3" fill="#F87171">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Threshold line -->
+      <line x1="12" y1="36" x2="132" y2="36" stroke="#F87171" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <!-- Time series curve with anomaly spike -->
+      <polyline points="14,64 32,58 48,62 64,54 78,57 92,26 106,56 122,52 132,55" fill="none" stroke="#FBBF24" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Pulsing anomaly marker -->
+      <circle cx="92" cy="26" r="5" fill="#EF4444" fill-opacity="0.35">
+        <animate attributeName="r" values="4;8;4" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="92" cy="26" r="2.8" fill="#F87171"/>
+    </g>
+
+    <g transform="translate(26, 24)">
+      <rect width="136" height="22" rx="11" fill="#33210D" stroke="#FBBF24" stroke-opacity="0.55"/>
+      <circle cx="13" cy="11" r="3" fill="#FBBF24"/>
+      <text x="24" y="14.5" fill="#FDE68A" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" letter-spacing="1">REPO 09 · ML</text>
+
+      <text x="0" y="54" fill="#F8FAFC" font-family="Inter, -apple-system, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.4">Prediction &amp; Anomaly</text>
+      <text x="0" y="75" fill="#FDE68A" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="600">Forecasting, Drift Analysis &amp; Alerting</text>
+
+      <text x="0" y="106" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">• Random Forest &amp; Isolation Forest with temporal data splits</text>
+      <text x="0" y="126" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">• Baseline comparisons, alert verification &amp; saved inference</text>
+      <text x="0" y="146" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12.5">• Regime-shift simulation highlighting model failure modes</text>
+
+      <g transform="translate(0, 170)" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="96" height="24" rx="6" fill="#332110" stroke="#6B4A1A"/>
+        <text x="48" y="15.5" text-anchor="middle" fill="#FDE68A">Scikit-learn</text>
+
+        <rect x="104" y="0" width="114" height="24" rx="6" fill="#332110" stroke="#6B4A1A"/>
+        <text x="161" y="15.5" text-anchor="middle" fill="#FDE68A">Isolation Forest</text>
+
+        <rect x="226" y="0" width="72" height="24" rx="6" fill="#332110" stroke="#6B4A1A"/>
+        <text x="262" y="15.5" text-anchor="middle" fill="#FDE68A">FastAPI</text>
+
+        <rect x="306" y="0" width="64" height="24" rx="6" fill="#332110" stroke="#6B4A1A"/>
+        <text x="338" y="15.5" text-anchor="middle" fill="#FDE68A">Vue.js</text>
+
+        <text x="538" y="16" text-anchor="end" fill="#FBBF24" font-size="11.5">Explore →</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="246.5" rx="16" fill="none" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

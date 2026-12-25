@@ -47,40 +47,30 @@
 ## Featured AI Systems
 
 <p align="left">
-  End-to-end applied AI systems engineered inside <a href="https://github.com/Dung1424/AI-Engineer"><b><code>Dung1424/AI-Engineer</code></b></a> — click any card to inspect the architecture, API, and local runnable demo.
+  All <b>12 end-to-end applied AI systems</b> built inside <a href="https://github.com/Dung1424/AI-Engineer"><b><code>Dung1424/AI-Engineer</code></b></a> — click any card to inspect its architecture, API, and runnable local UI.
 </p>
 
 <div align="center">
 
-<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-may-vision.svg" width="49%" alt="Mây Vision — Real-Time Video Analytics"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/11-voice-agent"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-may-voice.svg" width="49%" alt="Mây Voice — 2-Way Real-Time AI Voice Agent"/></a>
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-may-vision.svg" width="49%" alt="Repo 12 — Mây Vision Real-Time Video Analytics"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/11-voice-agent"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-may-voice.svg" width="49%" alt="Repo 11 — Mây Voice 2-Way Real-Time AI Voice Agent"/></a>
 
-<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/10-task-agent"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-task-agent.svg" width="49%" alt="Order Support Action Agent"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-rag-suite.svg" width="49%" alt="RAG, Multimodal & Vision Suite"/></a>
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/10-task-agent"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-task-agent.svg" width="49%" alt="Repo 10 — Order Support Action Agent"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/09-prediction-anomaly"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-09-anomaly.svg" width="49%" alt="Repo 09 — Prediction & Anomaly Detection"/></a>
+
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/08-csv-reporting"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-08-csv-reporting.svg" width="49%" alt="Repo 08 — Grounded CSV Analytics & Reporting"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/07-call-processing"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-07-call-processing.svg" width="49%" alt="Repo 07 — Call Processing & Source-Linked Audit"/></a>
+
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/06-recommendation-system"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-06-recommender.svg" width="49%" alt="Repo 06 — Explainable Recommender System"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/05-semantic-search"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-05-semantic-search.svg" width="49%" alt="Repo 05 — Multimodal Semantic Search"/></a>
+
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/04-image-classification-moderation"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-04-image-moderation.svg" width="49%" alt="Repo 04 — Image Classification & Moderation"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/03-document-extraction"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-03-doc-extraction.svg" width="49%" alt="Repo 03 — Invoice & Contract Extraction"/></a>
+
+<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/02-document-rag"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-02-document-rag.svg" width="49%" alt="Repo 02 — Citation-Backed Document RAG"/></a>&nbsp;<a href="https://github.com/Dung1424/AI-Engineer/tree/main/projects/01-customer-support-chatbot"><img src="https://cdn.jsdelivr.net/gh/Dung1424/Dung1424@main/assets/card-01-support-chatbot.svg" width="49%" alt="Repo 01 — Customer Support Chatbot"/></a>
+
+<br/>
+
+<sub>
+  Also built <a href="https://github.com/Dung1424/AI-Engineer/tree/main/learning-app"><b>AI Path</b></a> — an interactive Vue.js workspace covering the full 6-stage AI Engineer curriculum (Python, Math, ML, Deep Learning, LLM/RAG &amp; Workflows).
+</sub>
 
 </div>
-
-<br/>
-
-<details>
-<summary><b>Explore all 12 Applied AI Systems &amp; Interactive Learning Workspace</b></summary>
-<br/>
-
-| # | System | Core Stack &amp; Highlights |
-|:-:|:--|:--|
-| 12 | [Mây Vision — Video Analytics](https://github.com/Dung1424/AI-Engineer/tree/main/projects/12-video-analytics) | YOLO11n + ByteTrack, ROI polygon, In/Out line counting, H.264 overlay, FastAPI &amp; Vue.js |
-| 11 | [Mây Voice — 2-Way Voice Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/11-voice-agent) | LiveKit WebRTC, Silero VAD, Whisper v3 Turbo, Llama 3.3 70B, streaming Neural TTS |
-| 10 | [Order Support &amp; Action Agent](https://github.com/Dung1424/AI-Engineer/tree/main/projects/10-task-agent) | 8 Cloudflare AI tools, SQLite, HITL approval checkpoints, atomic receipts |
-| 09 | [Prediction &amp; Anomaly Detection](https://github.com/Dung1424/AI-Engineer/tree/main/projects/09-prediction-anomaly) | Random Forest, Isolation Forest, temporal splits, drift evaluation |
-| 08 | [Grounded CSV Analytics &amp; Reporting](https://github.com/Dung1424/AI-Engineer/tree/main/projects/08-csv-reporting) | Go exact-rational validation, row-linked snapshots, fact-based reporting |
-| 07 | [Call Transcription &amp; Audit](https://github.com/Dung1424/AI-Engineer/tree/main/projects/07-call-processing) | FFmpeg, local Whisper, versioned transcripts, audio-synced citations |
-| 06 | [Explainable Recommender System](https://github.com/Dung1424/AI-Engineer/tree/main/projects/06-recommendation-system) | User interaction profiles, 4 baselines, score decomposition &amp; evaluation |
-| 05 | [Text &amp; Image Semantic Search](https://github.com/Dung1424/AI-Engineer/tree/main/projects/05-semantic-search) | Local MiniLM &amp; OpenCLIP embeddings, versioned vector index, cosine retrieval |
-| 04 | [Image Classification &amp; Moderation](https://github.com/Dung1424/AI-Engineer/tree/main/projects/04-image-classification-moderation) | PyTorch / MobileNetV3, image quality checks, audit history &amp; snapshots |
-| 03 | [Invoice &amp; Contract Extraction](https://github.com/Dung1424/AI-Engineer/tree/main/projects/03-document-extraction) | Labeled field extraction, total/date validation, structured JSON export |
-| 02 | [Citation-Backed Document RAG](https://github.com/Dung1424/AI-Engineer/tree/main/projects/02-document-rag) | TXT/MD/PDF ingestion, local retrieval baselines, verifiable source citations |
-| 01 | [Customer Support Chatbot](https://github.com/Dung1424/AI-Engineer/tree/main/projects/01-customer-support-chatbot) | Policy &amp; order tool routing, grounded answers, support ticket workflows |
-| — | [AI Path — Interactive Learning App](https://github.com/Dung1424/AI-Engineer/tree/main/learning-app) | Vue.js workspace for 6-stage AI Engineer curriculum (Python, Math, ML, DL, LLM/RAG, Workflows) |
-
-</details>
 
 <br/>
 
