@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="250" viewBox="0 0 390 250" role="img" aria-labelledby="title desc">
-  <title id="title">Mây Guard — AI Code Review, OSV CVE &amp; MCP</title>
-  <desc id="desc">REPO 13 · SEC &amp; MCP project card for Mây Guard.</desc>
+  <title id="title">AI Code Reviewer — AST Security, OSV CVE &amp; MCP Server</title>
+  <desc id="desc">REPO 13 · SEC &amp; MCP project card for AI Code Reviewer.</desc>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1A0B16"/>
@@ -40,8 +40,8 @@
       <text x="22" y="14.5" fill="#FCE7F3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.8">REPO 13 · SEC &amp; MCP</text>
 
       <!-- Title & Subtitle -->
-      <text x="0" y="56" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">Mây Guard</text>
-      <text x="0" y="79" fill="#FBCFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">AI Code Review, OSV CVE &amp; MCP</text>
+      <text x="0" y="56" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">AI Code Reviewer</text>
+      <text x="0" y="79" fill="#FBCFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">AST Security, OSV CVE &amp; MCP Server</text>
 
       <!-- Divider Hairline -->
       <line x1="0" y1="94" x2="346" y2="94" stroke="#831843" stroke-opacity="0.55" stroke-width="1"/>
