@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="250" viewBox="0 0 390 250" role="img" aria-labelledby="title desc">
+  <title id="title">Support Chatbot — Grounded Policy &amp; Order Tools</title>
+  <desc id="desc">REPO 01 · CHAT project card for Support Chatbot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071617"/>
+      <stop offset="55%" stop-color="#0B2223"/>
+      <stop offset="100%" stop-color="#0D2E2A"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="88%" cy="16%" r="60%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#071617" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="388" height="248" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="390" height="250" fill="url(#bg)"/>
+    <rect width="390" height="250" fill="url(#orb)"/>
+    <rect x="0" y="0" width="390" height="3.5" fill="url(#accent)"/>
+
+    <!-- Top-right Mini Visual -->
+    <g transform="translate(268, 20)">
+      <rect width="100" height="62" rx="10" fill="#051112" stroke="#185C4F" stroke-width="1"/>
+      <rect x="34" y="12" width="56" height="13" rx="6" fill="#0E342D" stroke="#34D399" stroke-opacity="0.6"/>
+          <rect x="42" y="16.5" width="38" height="3.5" rx="1.5" fill="#6EE7B7" opacity="0.75"/>
+          <rect x="10" y="30" width="66" height="20" rx="6" fill="#0D2847" stroke="#38BDF8" stroke-opacity="0.6"/>
+          <rect x="17" y="35" width="36" height="3.5" rx="1.5" fill="#7DD3FC" opacity="0.85"/>
+          <rect x="17" y="42" width="24" height="3.5" rx="1.5" fill="#34D399" opacity="0.8"/>
+          <circle cx="66" cy="40" r="3.5" fill="#34D399"/>
+    </g>
+
+    <g transform="translate(22, 22)">
+      <!-- Repo Pill -->
+      <rect width="129" height="22" rx="11" fill="#0D352E" stroke="#34D399" stroke-opacity="0.55"/>
+      <circle cx="12" cy="11" r="3" fill="#34D399"/>
+      <text x="22" y="14.5" fill="#A7F3D0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.8">REPO 01 · CHAT</text>
+
+      <!-- Title & Subtitle -->
+      <text x="0" y="56" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">Support Chatbot</text>
+      <text x="0" y="79" fill="#6EE7B7" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">Grounded Policy &amp; Order Tools</text>
+
+      <!-- Divider Hairline -->
+      <line x1="0" y1="94" x2="346" y2="94" stroke="#185C4F" stroke-opacity="0.55" stroke-width="1"/>
+
+      <!-- 2 High-Signal Highlights -->
+      <text x="0" y="118" fill="#E2E8F0" font-family="Inter, -apple-system, sans-serif" font-size="13">• Multi-turn chat with policy/order tool routing</text>
+      <text x="0" y="141" fill="#94A3B8" font-family="Inter, -apple-system, sans-serif" font-size="13">• Source-backed replies &amp; automated tickets</text>
+
+      <!-- Bottom Pills + Explore -->
+      <g transform="translate(0, 178)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="73" height="24" rx="6" fill="#0D352E" stroke="#185C4F" stroke-width="1"/><text x="36.5" y="15.5" text-anchor="middle" fill="#A7F3D0">Chatbot</text><rect x="81" y="0" width="96" height="24" rx="6" fill="#0D352E" stroke="#185C4F" stroke-width="1"/><text x="129.0" y="15.5" text-anchor="middle" fill="#A7F3D0">Tool Route</text><rect x="185" y="0" width="73" height="24" rx="6" fill="#0D352E" stroke="#185C4F" stroke-width="1"/><text x="221.5" y="15.5" text-anchor="middle" fill="#A7F3D0">Tickets</text>
+        <text x="346" y="16" text-anchor="end" fill="#34D399" font-size="12" font-weight="700">→</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="388.5" height="248.5" rx="16" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
